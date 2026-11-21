@@ -84,7 +84,7 @@ class VueJsPlusModule extends FileModule {
 		// Add messages used inside Codex Vue components. The message keys are defined in the
 		// "messageKeys.json" file
 		if ( count( $this->components ) > 0 ) {
-			$messageKeyFilePath = $this->makeFilePath( '/VueJsPlus/resources/messageKeys.json' )->getLocalPath();
+			$messageKeyFilePath = $this->getLocalPath( $this->makeFilePath( '/VueJsPlus/resources/messageKeys.json' ) );
 			$messageKeys = json_decode( file_get_contents( $messageKeyFilePath ), true );
 			$messages = array_merge( $messages, $messageKeys );
 		}
