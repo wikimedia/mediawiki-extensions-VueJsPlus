@@ -1,7 +1,8 @@
 {
 	"@metadata": {
 		"authors": [
-			"Saraiki"
+			"Saraiki",
+			"Tauqeerkhansurani"
 		]
 	},
 	"vuejsplus-data-tree-expand-btn-expanded-aria-label": "ولھیٹو",
@@ -9,5 +10,12 @@
 	"vuejsplus-data-grid-option-sort-string-asc": "ترتیب صعودی",
 	"vuejsplus-data-grid-option-filter-string": "لبھو",
 	"vuejsplus-data-grid-boolean-cell-image-alt-text-neutral": "غیر جانبدار",
-	"vuejsplus-data-grid-option-filter-date-from-label": "شروع تریخ"
+	"vuejsplus-data-grid-option-filter-date-from-label": "شروع تریخ",
+	"vuejsplus-desc": "VueJs جزاں دا مجموعہ",
+	"vuejsplus-data-grid-option-sort-string-desc": "گھٹدی ترتیب وچ چھانٹو",
+	"vuejsplus-data-grid-aria-live-filtered-rows": "{{PLURAL:$1|ہک قطار|$1 قطاراں}} لبھ ڳئی",
+	"vuejsplus-data-grid-option-button-aria-label": "کالم $1 دے اختیار",
+	"vuejsplus-data-grid-boolean-cell-image-alt-text-checked": "چیک کیتا گیا",
+	"vuejsplus-data-grid-boolean-cell-image-alt-text-unchecked": "چیک کائنی کیتا گیا",
+	"vuejsplus-data-grid-option-filter-date-to-label": "تاریخ تئیں"
 }
